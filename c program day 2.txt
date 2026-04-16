@@ -1,0 +1,144 @@
+c program day 2
+
+1)
+#include <stdio.h>
+
+int main() {
+    int a[3];
+    char b[3];
+    float c[3];
+    char d[6] = "hello";
+    printf("int array = %lu bytes\n", sizeof(a));
+    printf("char array = %lu bytes\n", sizeof(b));
+    printf("float array = %lu bytes\n", sizeof(c));
+    printf("string array = %lu bytes\n", sizeof(d));
+
+    return 0;
+}
+
+2)
+#include <stdio.h>
+
+int main() {
+ int arr[3] ={10,20,30};
+ printf("%d %d %d",arr[0],arr[1],arr[2]);
+
+    
+}
+
+3)
+#include <stdio.h>
+
+int main() {
+ int arr[3][3] ={{10,20,30},{40,50,60}};
+printf("%d %d %d",arr[0][0],arr[1][1],arr[2][2]);
+    
+}
+
+
+4)
+
+
+#include <stdio.h>
+
+int main() {
+ int arr[2][3] ={{10,20,30},{40,50,60}};
+ for(int i=0;i<2;i++){
+     for(int j=0;j<3;j++){
+         printf("%d ", arr[i][j]);
+         }
+    printf("\n");
+ }
+}
+
+5)
+#include <stdio.h>
+
+int main() {
+    int arr[2][3];
+    
+    // Input loop - fixed the inner loop condition
+    for(int i = 0; i < 2; i++) {
+        for(int j = 0; j < 2; j++) {
+            scanf("%d", &arr[i][j]);  // Removed space after %d
+        }
+    }
+    
+    // Output loop - fixed variable names and loop conditions
+    for(int i = 0; i < 2; i++) {
+        for(int j = 0; j < 2; j++) {
+            printf("%d ", arr[i][j]);
+        } 
+        printf("\n");
+    }
+    
+    return 0;
+}
+
+
+6)
+
+
+#include <stdio.h>
+
+int main() {
+    int arr[2][2];
+    
+    // Input
+    printf("Enter 4 elements for 2x2 matrix:\n");
+    for(int i = 0; i < 2; i++) {
+        for(int j = 0; j < 2; j++) {
+            scanf("%d", &arr[i][j]);
+        }
+    }
+    
+    // Output
+    printf("\nThe matrix is:\n");
+    for(int i = 0; i < 2; i++) {
+        for(int j = 0; j < 2; j++) {
+            printf("%d ", arr[i][j]);
+        }
+        printf("\n");
+    }
+    
+    return 0;
+}
+
+
+
+7)
+
+#include <stdio.h>
+
+int main() {
+    int a[2][2]={{1,2},{3,4}};
+    int b[2][2]={{5,6},{7,8}};
+    int c[2][2];
+    
+    for(int i=0; i<2; i++){        // Fixed: changed i+= to i++
+        for(int j=0; j<2; j++){    // Fixed: changed 'o' to 0
+            c[i][j]=a[i][j]+b[i][j];
+            printf("%d ", c[i][j]);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+
+
+8)
+
+#include <stdio.h>
+
+int main() {
+    int a = 10;
+    int *p;
+    
+    p = &a;
+    
+    printf("value of a = %d\n", a);
+    printf("address  of a = %p\n", &a);
+    printf("pointer value (address) = %p\n", p);
+
+    return 0;
+}
